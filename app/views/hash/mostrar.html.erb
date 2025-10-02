@@ -1,0 +1,14 @@
+<h2>Datos de la persona</h2>
+
+<table class="persona">
+  <tr>
+    <th>Campo</th>
+    <th>Valor</th>
+  </tr>
+  <% @persona.each do |clave, valor| %>
+    <tr>
+      <td><%= clave.to_s.capitalize %></td>
+      <td><%= valor %></td>
+    </tr>
+  <% end %>
+</table>
